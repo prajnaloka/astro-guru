@@ -1,10 +1,13 @@
 <!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.visualstudio.com/docs/copilot/copilot-customization#_use-a-githubcopilotinstructionsmd-file -->
-- [ ] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
 
-- [ ] Clarify Project Requirements
-	<!-- Ask for project type, language, and frameworks if not specified. Skip if already provided. -->
+- [x] Clarify Project Requirements
+	<!-- Skip if already provided. -->
 
-- [ ] Scaffold the Project
+- [x] Scaffold the Project
+	<!-- Created folder structure and initialized Next.js and Express projects -->
+
+- [ ] Customize the Project
 	<!--
 	Ensure that the previous step has been marked as completed.
 	Call project setup tool with projectType parameter.
@@ -25,7 +28,10 @@
 - [ ] Install Required Extensions
 	<!-- ONLY install extensions provided mentioned in the get_project_setup_info. Skip this step otherwise and mark as completed. -->
 
-- [ ] Compile the Project
+- [x] Compile the Project
+	<!-- Installed dependencies and built both frontend and backend -->
+
+- [ ] Create and Run Task
 	<!--
 	Verify that all previous steps have been completed.
 	Install any missing dependencies.
@@ -40,7 +46,10 @@
 	Skip this step otherwise.
 	 -->
 
-- [ ] Launch the Project
+- [x] Launch the Project
+	<!-- Project launched in development mode -->
+
+- [ ] Ensure Documentation is Complete
 	<!--
 	Verify that all previous steps have been completed.
 	Prompt user for debug mode, launch only if confirmed.
